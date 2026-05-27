@@ -165,7 +165,7 @@ export const ACTION_HORIZONS: ActionHorizon[] = [
         variant: 'blue',
       },
       {
-        title: 'Alianza B2B y Visibilidad en Catálogo',
+        title: 'Perfil premium',
         body: 'Articular una alianza con el equipo B2B para que los candidatos registrados obtengan prelación en el catálogo o mayor visibilidad desde las vacantes. Complementar con notificaciones y tips personalizados que ayuden a mejorar el match y mantener el engagement post-registro.',
         variant: 'blue',
       },
