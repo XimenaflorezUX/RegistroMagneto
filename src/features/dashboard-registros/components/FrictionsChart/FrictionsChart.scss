@@ -1,0 +1,148 @@
+@use '../../../../styles/tokens' as *;
+
+.frictions-chart {
+  display: grid;
+  gap: $space-xl;
+
+  @media (min-width: $breakpoint-lg) {
+    grid-template-columns: 3fr 2fr;
+  }
+}
+
+.frictions-chart__graph {
+  padding: $space-lg;
+  border-radius: $radius-xl;
+  background-color: $color-white;
+  box-shadow: $shadow-card;
+}
+
+.frictions-chart__title {
+  margin: 0 0 $space-md;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: $color-text;
+}
+
+.frictions-chart__canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 21.875rem;
+  max-height: 25rem;
+
+  canvas {
+    color: rgba(41, 15, 34, 1);
+  }
+
+  @media (min-width: $breakpoint-md) {
+    height: 25rem;
+  }
+}
+
+.frictions-chart__hint {
+  margin: $space-md 0 0;
+  text-align: center;
+  font-size: 0.75rem;
+  color: $color-text-light;
+}
+
+.frictions-chart__panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: $space-lg;
+  border: 1px solid $color-navy-tint;
+  border-radius: $radius-xl;
+  background-color: $color-navy-surface;
+  box-shadow: inset 0 2px 4px rgb(12 30 50 / 0.04);
+}
+
+.frictions-chart__placeholder {
+  padding: $space-xl;
+  text-align: center;
+  color: $color-text-light;
+}
+
+.frictions-chart__placeholder-icon {
+  display: block;
+  margin-bottom: $space-md;
+  font-size: 3rem;
+}
+
+.frictions-chart__placeholder p {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.frictions-chart__detail-head {
+  display: flex;
+  gap: $space-md;
+  align-items: center;
+  margin-bottom: $space-md;
+  padding-bottom: $space-md;
+  border-bottom: 1px solid $color-border;
+}
+
+.frictions-chart__detail-icon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.frictions-chart__detail-label {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 900;
+}
+
+.frictions-chart__detail-subtitle {
+  margin: $space-xs 0 0;
+  font-weight: 600;
+  color: $color-text-muted;
+}
+
+.frictions-chart__symptoms-title {
+  margin: 0 0 $space-md;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $color-magneto-navy;
+}
+
+.frictions-chart__symptoms {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.frictions-chart__symptoms li {
+  display: flex;
+  gap: $space-sm;
+  align-items: flex-start;
+  margin-bottom: $space-sm;
+  color: $color-text;
+  line-height: 1.5;
+}
+
+.frictions-chart__symptom-bullet {
+  flex-shrink: 0;
+  font-weight: 700;
+}
+
+.frictions-chart__detail--fade {
+  animation: frictions-fade-in 0.4s ease-out forwards;
+}
+
+@keyframes frictions-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.625rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

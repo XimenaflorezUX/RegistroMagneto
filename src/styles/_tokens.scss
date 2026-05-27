@@ -1,0 +1,69 @@
+// Paleta Magneto Green
+$color-green-50: #f1fbf4;
+$color-green-100: #cef1dc;
+$color-green-200: #9ee4b8;
+$color-green-300: #6dd695;
+$color-green-400: #3dc971;
+$color-green-500: #0cbb4e;
+$color-green-600: #098c3b;
+
+// Azul marino Magneto (logo "agneto")
+$color-navy-900: #0c1e32;
+$color-navy-800: #152a45;
+$color-navy-700: #1e3a5f;
+$color-navy-500: #2d5278;
+$color-navy-surface: #f0f4f8;
+$color-navy-tint: #dce4ef;
+$color-magneto-navy: $color-navy-800;
+
+// Roles semánticos (usar estos en componentes nuevos)
+$color-brand: $color-green-600;
+$color-brand-accent: $color-green-500;
+$color-brand-light: $color-green-400;
+$color-brand-soft: $color-green-200;
+$color-brand-tint: $color-green-100;
+$color-brand-surface: $color-green-50;
+
+// Alias legacy (evitar en código nuevo)
+$color-blue-primary: $color-brand;
+$color-cyan: $color-brand-light;
+$color-hover-blue: $color-brand-accent;
+
+// Acentos semánticos (alertas, gráficos, énfasis puntual)
+$color-orange: #f97316;
+$color-yellow: #fbbf24;
+$color-warning-bg: #fff7ed;
+$color-warning-border: #ffedd5;
+
+$color-slate-muted: #94a3b8;
+$color-slate-bg: #f8fafc;
+$color-surface-muted: #f9fafb;
+$color-surface-hover: #f3f4f6;
+$color-text: #0f172a;
+$color-text-secondary: #334155;
+$color-text-muted: #64748b;
+$color-text-light: #94a3b8;
+$color-white: #ffffff;
+$color-grid: #e2e8f0;
+$color-border: #e2e8f0;
+
+$radius-sm: 0.5rem;
+$radius-md: 0.75rem;
+$radius-lg: 1rem;
+$radius-xl: 1.25rem;
+
+$shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+$shadow-nav: 0 10px 15px -3px rgb(0 0 0 / 0.08);
+
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$space-lg: 1.5rem;
+$space-xl: 2rem;
+$space-2xl: 2.5rem;
+$space-3xl: 3rem;
+
+$nav-width: 16rem;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
