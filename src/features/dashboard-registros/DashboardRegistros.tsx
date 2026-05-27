@@ -33,7 +33,7 @@ const DashboardRegistros = () => {
           <h1 className="dashboard-registros__nav-title">
             <img
               className="dashboard-registros__nav-logo"
-              src="/assets/magneto-empleos-logo.png"
+              src={`${import.meta.env.BASE_URL}assets/magneto-empleos-logo.png`}
               alt="Magneto empleos"
               width={163}
               height={50}

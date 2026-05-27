@@ -31,3 +31,11 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## Sitio publicado (GitHub Pages)
+
+Tras cada push a `main`, el workflow despliega automáticamente el sitio en:
+
+**https://ximenaflorezux.github.io/RegistroMagneto/**
+
+La primera vez puede tardar 1–2 minutos. Revisa el estado en la pestaña **Actions** del repositorio.
