@@ -134,16 +134,16 @@
   margin: 0 0 $space-md;
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 900;
-  color: $color-brand;
+  color: $color-text-secondary;
   line-height: 1.1;
 }
 
 .dashboard-registros__page-intro {
   margin: 0;
   max-width: 48rem;
-  font-size: 1.125rem;
+  font-size: 1rem;
   line-height: 1.6;
-  color: $color-text-muted;
+  color: $color-text-secondary;
 }
 
 .dashboard-registros__section {
@@ -176,7 +176,8 @@
   color: $color-brand;
 
   &--cyan {
-    border-bottom-color: $color-brand-accent;
+    color: $color-text-secondary;
+    border-bottom-color: $color-text-secondary;
   }
 
   &--blue,
@@ -417,7 +418,7 @@
 
 .dashboard-registros__horizon-intro {
   margin: 0 0 $space-lg;
-  font-size: 1.125rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: $color-text-secondary;
 }
